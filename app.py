@@ -1,1 +1,1 @@
-print('App is working perfectly - Version 7')
+print('App is working perfectly - Version 8')
